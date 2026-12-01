@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-11-30T05:58:35.145Z",
+    "lastStreamingUpdate": "2026-12-01T14:04:03.280Z",
     "totalMovies": 250
   },
   "movies": [
@@ -661,9 +661,9 @@
       "title": "Alien",
       "rating": 8.4,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": false,
         "max": false
       }
@@ -1482,7 +1482,7 @@
       "streaming": {
         "netflix": false,
         "prime": true,
-        "disney": false,
+        "disney": true,
         "hulu": true,
         "max": false
       }
@@ -1885,7 +1885,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": false,
         "max": false
       }
@@ -1936,7 +1936,7 @@
       "rating": 8.2,
       "streaming": {
         "netflix": false,
-        "prime": true,
+        "prime": false,
         "disney": false,
         "hulu": false,
         "max": false
@@ -2002,7 +2002,7 @@
       "streaming": {
         "netflix": false,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": false,
         "max": false
       }
@@ -2119,7 +2119,7 @@
       "streaming": {
         "netflix": true,
         "prime": true,
-        "disney": false,
+        "disney": true,
         "hulu": true,
         "max": false
       }
