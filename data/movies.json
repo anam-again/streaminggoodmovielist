@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-01T14:04:03.280Z",
+    "lastStreamingUpdate": "2026-12-02T19:56:57.989Z",
     "totalMovies": 250
   },
   "movies": [
@@ -77,7 +77,7 @@
       "rating": 9,
       "streaming": {
         "netflix": false,
-        "prime": false,
+        "prime": true,
         "disney": false,
         "hulu": false,
         "max": false
@@ -363,7 +363,7 @@
       "rating": 8.6,
       "streaming": {
         "netflix": false,
-        "prime": true,
+        "prime": false,
         "disney": false,
         "hulu": false,
         "max": false
@@ -546,7 +546,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": false,
         "max": false
       }
@@ -571,7 +571,7 @@
       "rating": 8.5,
       "streaming": {
         "netflix": false,
-        "prime": false,
+        "prime": true,
         "disney": true,
         "hulu": false,
         "max": false
@@ -661,7 +661,7 @@
       "title": "Alien",
       "rating": 8.4,
       "streaming": {
-        "netflix": false,
+        "netflix": true,
         "prime": false,
         "disney": true,
         "hulu": false,
@@ -923,7 +923,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": true,
         "max": false
       }
@@ -1832,7 +1832,7 @@
       "rating": 8.2,
       "streaming": {
         "netflix": false,
-        "prime": true,
+        "prime": false,
         "disney": false,
         "hulu": false,
         "max": false
@@ -1978,7 +1978,7 @@
         "prime": false,
         "disney": false,
         "hulu": false,
-        "max": false
+        "max": true
       }
     },
     {
@@ -2588,7 +2588,7 @@
         "netflix": false,
         "prime": false,
         "disney": false,
-        "hulu": false,
+        "hulu": true,
         "max": false
       }
     },
@@ -2652,7 +2652,7 @@
       "streaming": {
         "netflix": false,
         "prime": false,
-        "disney": false,
+        "disney": true,
         "hulu": false,
         "max": false
       }
@@ -2836,7 +2836,7 @@
         "prime": true,
         "disney": false,
         "hulu": false,
-        "max": false
+        "max": true
       }
     },
     {
@@ -2950,7 +2950,7 @@
       "rating": 8.1,
       "streaming": {
         "netflix": false,
-        "prime": true,
+        "prime": false,
         "disney": false,
         "hulu": false,
         "max": false
@@ -3070,7 +3070,7 @@
         "prime": false,
         "disney": false,
         "hulu": false,
-        "max": false
+        "max": true
       }
     },
     {
@@ -3106,7 +3106,7 @@
       "rating": 8.1,
       "streaming": {
         "netflix": false,
-        "prime": false,
+        "prime": true,
         "disney": false,
         "hulu": false,
         "max": false
@@ -3119,7 +3119,7 @@
       "rating": 8,
       "streaming": {
         "netflix": false,
-        "prime": false,
+        "prime": true,
         "disney": false,
         "hulu": false,
         "max": false
