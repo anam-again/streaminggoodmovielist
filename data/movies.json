@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-02T19:56:57.989Z",
+    "lastStreamingUpdate": "2026-12-03T23:33:51.479Z",
     "totalMovies": 250
   },
   "movies": [
@@ -547,7 +547,7 @@
         "netflix": true,
         "prime": false,
         "disney": true,
-        "hulu": false,
+        "hulu": true,
         "max": false
       }
     },
@@ -1324,7 +1324,7 @@
       "title": "Lawrence of Arabia",
       "rating": 8.3,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
@@ -3040,7 +3040,7 @@
       "title": "Hachi: A Dog&apos;s Tale",
       "rating": 8.1,
       "streaming": {
-        "netflix": false,
+        "netflix": true,
         "prime": false,
         "disney": false,
         "hulu": false,
