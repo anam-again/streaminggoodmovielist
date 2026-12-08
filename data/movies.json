@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-07T06:00:06.416Z",
+    "lastStreamingUpdate": "2026-12-08T09:41:42.622Z",
     "totalMovies": 250
   },
   "movies": [
@@ -1312,7 +1312,7 @@
       "rating": 8.3,
       "streaming": {
         "netflix": false,
-        "prime": false,
+        "prime": true,
         "disney": false,
         "hulu": false,
         "max": false
