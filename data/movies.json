@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-09T09:25:40.298Z",
+    "lastStreamingUpdate": "2026-12-10T12:48:53.184Z",
     "totalMovies": 250
   },
   "movies": [
@@ -661,7 +661,7 @@
       "title": "Alien",
       "rating": 8.4,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": true,
         "hulu": false,
