@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-17T04:32:56.151Z",
+    "lastStreamingUpdate": "2026-12-18T03:49:49.438Z",
     "totalMovies": 250
   },
   "movies": [
@@ -546,7 +546,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": true,
         "max": false
       }
@@ -663,7 +663,7 @@
       "streaming": {
         "netflix": false,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
@@ -793,7 +793,7 @@
       "streaming": {
         "netflix": false,
         "prime": true,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
@@ -923,7 +923,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": true,
         "max": false
       }
@@ -1482,7 +1482,7 @@
       "streaming": {
         "netflix": false,
         "prime": true,
-        "disney": true,
+        "disney": false,
         "hulu": true,
         "max": false
       }
@@ -1534,7 +1534,7 @@
       "streaming": {
         "netflix": false,
         "prime": true,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
@@ -1885,7 +1885,7 @@
       "streaming": {
         "netflix": true,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
@@ -2002,7 +2002,7 @@
       "streaming": {
         "netflix": false,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
@@ -2119,7 +2119,7 @@
       "streaming": {
         "netflix": true,
         "prime": true,
-        "disney": true,
+        "disney": false,
         "hulu": true,
         "max": false
       }
@@ -2652,7 +2652,7 @@
       "streaming": {
         "netflix": false,
         "prime": false,
-        "disney": true,
+        "disney": false,
         "hulu": false,
         "max": false
       }
