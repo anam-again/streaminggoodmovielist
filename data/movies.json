@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2026-12-26T04:28:26.413Z",
+    "lastStreamingUpdate": "2026-12-27T04:08:07.528Z",
     "totalMovies": 250
   },
   "movies": [
@@ -414,7 +414,7 @@
       "title": "Gladiator",
       "rating": 8.5,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
