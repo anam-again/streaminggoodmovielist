@@ -1,7 +1,7 @@
 {
   "metadata": {
     "lastManualUpdate": "2026-10-19",
-    "lastStreamingUpdate": "2027-01-01T05:13:37.801Z",
+    "lastStreamingUpdate": "2027-01-02T04:44:15.022Z",
     "totalMovies": 250
   },
   "movies": [
@@ -505,7 +505,7 @@
       "title": "Psycho",
       "rating": 8.5,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
@@ -544,7 +544,7 @@
       "title": "The Prestige",
       "rating": 8.5,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": true,
@@ -1350,7 +1350,7 @@
       "title": "Scarface",
       "rating": 8.3,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
@@ -1949,7 +1949,7 @@
       "rating": 8.2,
       "streaming": {
         "netflix": false,
-        "prime": true,
+        "prime": false,
         "disney": false,
         "hulu": false,
         "max": false
@@ -2663,7 +2663,7 @@
       "title": "Jaws",
       "rating": 8.1,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
@@ -2793,7 +2793,7 @@
       "title": "The Deer Hunter",
       "rating": 8.1,
       "streaming": {
-        "netflix": true,
+        "netflix": false,
         "prime": false,
         "disney": false,
         "hulu": false,
